@@ -1,38 +1,38 @@
-# Hava Durumu
+# Weather
 
-Konumunuza göre güncel hava durumunu gösteren Flutter uygulaması. Şehir bilgisi cihazın konumundan alınır, hava durumu verisi [CollectAPI](https://collectapi.com/) Weather API'sinden çekilir.
+A Flutter app that shows the current weather for your location. The city is determined from the device's location, and weather data is fetched from the [CollectAPI](https://collectapi.com/) Weather API.
 
-## Ekran Görüntüleri
+## Screenshots
 
 <p align="center">
-  <img src="screenshots/forecast-1.png" width="250" alt="Pazartesi - Çarşamba tahmini" />
-  <img src="screenshots/forecast-2.png" width="250" alt="Cuma - Pazar tahmini" />
+  <img src="screenshots/forecast-1.png" width="250" alt="Monday - Wednesday forecast" />
+  <img src="screenshots/forecast-2.png" width="250" alt="Friday - Sunday forecast" />
 </p>
 
-## Özellikler
+## Features
 
-- Cihaz konumundan otomatik şehir tespiti
-- Türkçe hava durumu tahmini
-- Flutter ile yazıldı (Android, iOS, web ve masaüstü için çalışır)
+- Automatic city detection from the device location
+- Weather forecast in Turkish
+- Written with Flutter (works on Android, iOS, web, and desktop)
 
-## Kurulum
+## Installation
 
-1. [Flutter SDK](https://docs.flutter.dev/get-started/install) kurulu olmalı.
-2. Depoyu klonlayın:
+1. [Flutter SDK](https://docs.flutter.dev/get-started/install) must be installed.
+2. Clone the repository:
    ```bash
    git clone https://github.com/<kullanici-adi>/hava_durumu.git
    cd hava_durumu
    flutter pub get
    ```
-3. [CollectAPI](https://collectapi.com/) hesabı açıp Weather API için kendi API anahtarınızı alın.
-4. Uygulamayı anahtarla çalıştırın:
+3. Create a [CollectAPI](https://collectapi.com/) account and get your own API key for the Weather API.
+4. Run the app with your key:
    ```bash
-   flutter run --dart-define=COLLECTAPI_KEY=senin_anahtarin
+   flutter run --dart-define=COLLECTAPI_KEY=your_key
    ```
 
-> API anahtarı depoda tutulmaz. Anahtarınızı asla commit etmeyin.
+> The API key is not stored in the repository. Never commit your key.
 
-## Proje yapısı
+## Project structure
 
 ```
 lib/
@@ -42,7 +42,7 @@ lib/
 └── services/weather_service.dart
 ```
 
-## Kullanılan paketler
+## Packages used
 
 - `dio`
 - `geolocator`
