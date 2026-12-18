@@ -2,6 +2,13 @@
 
 Konumunuza göre güncel hava durumunu gösteren Flutter uygulaması. Şehir bilgisi cihazın konumundan alınır, hava durumu verisi [CollectAPI](https://collectapi.com/) Weather API'sinden çekilir.
 
+## Ekran Görüntüleri
+
+<p align="center">
+  <img src="screenshots/forecast-1.png" width="250" alt="Pazartesi - Çarşamba tahmini" />
+  <img src="screenshots/forecast-2.png" width="250" alt="Cuma - Pazar tahmini" />
+</p>
+
 ## Özellikler
 
 - Cihaz konumundan otomatik şehir tespiti
